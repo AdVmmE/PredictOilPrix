@@ -1,0 +1,5 @@
+Algorithme,MAE,RMSE,R2_Score
+Régression Linéaire,1.7135,2.1171,0.9659
+KNN,1.9544,2.4519,0.9542
+SVM (SVR),1.9446,2.4947,0.9526
+Arbre de Décision,2.4179,2.9704,0.9328
